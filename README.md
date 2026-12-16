@@ -1,5 +1,3 @@
-#Autonomous Data Analyst
-
 A chat-based data analysis tool. Upload a CSV, ask questions in plain English ("show top 7 customers by sales"), and a team of AI agents plans, writes, runs, and validates code to answer you — with charts and a written report — instead of a single LLM call guessing the answer.
 
 ## Why this exists
